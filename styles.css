@@ -29,6 +29,8 @@ button, input, select, textarea { font: inherit; }
 .site-header { position: sticky; z-index: 10; top: 0; display: flex; align-items: center; justify-content: space-between; height: 74px; padding: 0 clamp(24px, 7vw, 100px); background: rgba(248,245,235,.94); border-bottom: 1px solid rgba(71,75,61,.1); backdrop-filter: blur(12px); }
 .wordmark { font-family: var(--serif); font-size: 26px; letter-spacing: -.08em; text-decoration: none; }
 .wordmark span { color: var(--rose); font-style: italic; font-size: 19px; }
+.site-header .wordmark { display: inline-flex; align-items: center; gap: 7px; }
+.site-header .wordmark::before { width: 44px; height: 38px; flex: none; background: url("assets/wedding/cabin-watercolor-logo.png") center / contain no-repeat; content: ""; }
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); }
 .site-nav a { color: #56594f; font-family: var(--sans); font-size: 12px; letter-spacing: .07em; text-decoration: none; text-transform: uppercase; }
 .site-nav a:hover, .site-nav a:focus-visible { color: var(--rose); }
@@ -197,6 +199,7 @@ textarea { resize: vertical; }
 
 @media (max-width: 760px) {
   .site-header { height: 64px; padding: 0 22px; }
+  .site-header .wordmark::before { width: 40px; height: 34px; }
   .menu-toggle { display: grid; gap: 5px; padding: 10px; background: none; border: 0; }
   .menu-toggle span:not(.sr-only) { display: block; width: 22px; height: 1px; background: var(--ink); }
   .site-nav { position: absolute; top: 63px; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 10px 22px 18px; background: var(--cream); border-bottom: 1px solid rgba(71,75,61,.1); }
