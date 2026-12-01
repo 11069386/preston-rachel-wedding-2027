@@ -134,7 +134,6 @@ h2 em { color: var(--rose); font: normal 1.08em var(--script); }
 .photo-grid figure { position: relative; aspect-ratio: 3 / 4; min-height: 0; margin: 0; overflow: hidden; background: #e7e9dd; text-align: left; }
 .photo-grid img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; transition: transform .4s ease; }
 .photo-grid figure:hover img { transform: scale(1.025); }
-.photo-grid figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 40px 18px 14px; background: linear-gradient(transparent, rgba(38,56,45,.75)); color: white; font: 17px var(--serif); }
 .photo-note { margin: 20px 0 0; color: var(--muted); font-size: 11px; font-style: italic; }
 .rsvp-form { display: grid; width: min(100%, 440px); gap: 9px; margin-top: 28px; text-align: left; }
 .rsvp-form label, .mini-form label { margin-top: 7px; color: #55594f; font-family: var(--sans); font-size: 11px; font-weight: 600; }
