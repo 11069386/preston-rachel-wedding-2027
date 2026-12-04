@@ -88,6 +88,7 @@ h2 em { color: var(--rose); font: normal 1.08em var(--script); }
 .detail-icon { color: var(--rose); font-size: 24px; }
 .detail-card h3 { margin: 8px 0 10px; font-family: var(--serif); font-size: 20px; font-weight: 500; }
 .detail-card p { margin: 0; color: #686b60; font-size: 12px; line-height: 1.9; }
+.detail-card .cabin-coordinates { margin-top: 8px; font-size: 11px; line-height: 1.6; }
 .coming-soon { color: #888a7e; font-style: italic; }
 .text-link { padding: 0; background: none; border: 0; color: var(--sage); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; cursor: pointer; }
 .text-link:hover { color: var(--rose); }
