@@ -322,6 +322,14 @@ textarea { resize: vertical; }
 .stay-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
 .stay-links a { display: flex; justify-content: space-between; padding: 16px 18px; background: var(--paper); color: var(--forest); font: 600 11px var(--sans); text-decoration: none; }
 .stay-links a:hover { background: white; color: var(--rose); }
+.travel-info { margin-top: 40px; }
+.travel-info > h3 { margin: 0 0 18px; color: var(--forest); font: 500 28px var(--serif); text-align: center; }
+.travel-info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.travel-info-grid article { padding: 22px 20px; border-top: 2px solid #aabd9f; background: rgba(255,253,247,.7); text-align: center; }
+.travel-info-icon { color: var(--rose); font-size: 22px; }
+.travel-info-grid h4 { margin: 8px 0; color: var(--forest); font: 500 19px var(--serif); }
+.travel-info-grid p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.travel-time-note { margin: 12px 0 0; color: var(--muted); font-size: 12px; font-style: italic; text-align: center; }
 
 .leavenworth { background: #f8f5eb; text-align: center; }
 .explore-grid { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 12px; }
@@ -350,7 +358,7 @@ textarea { resize: vertical; }
   .hero { min-height: 670px; }
   .hero-photo { background-position: 58% center; }
   .hero-shade { background: rgba(31,49,37,.45); }
-  .weekend-grid, .details-grid, .stay-links { grid-template-columns: 1fr; }
+  .weekend-grid, .details-grid, .stay-links, .travel-info-grid { grid-template-columns: 1fr; }
   .weekend-card { min-height: auto; }
   .cabin { grid-template-columns: 1fr; }
   .cabin-feature, .cabin-feature img { min-height: 280px; }
