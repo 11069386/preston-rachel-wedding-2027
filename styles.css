@@ -128,7 +128,6 @@ h2 em { color: var(--rose); font: normal 1.08em var(--script); }
 .rsvp-card:focus-visible { outline: 3px solid var(--sage); outline-offset: 3px; }
 .rsvp-card-flower { color: var(--rose); font-size: 28px; }
 .rsvp-card strong { font: 500 26px var(--serif); }
-.rsvp-card > span:nth-of-type(2) { color: var(--muted); font-size: 12px; }
 .rsvp-card-action { display: inline-flex; gap: 10px; margin-top: 5px; padding: 12px 18px; background: var(--sage); color: white; font: 700 10px var(--sans); letter-spacing: .1em; text-transform: uppercase; }
 .photos { background: var(--paper); text-align: center; }
 .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -335,6 +334,12 @@ textarea { resize: vertical; }
 
 .rsvp { background: #edf1e7; }
 .faq { background: var(--paper); }
+.contacts { display: grid; justify-items: center; background: #edf1e7; text-align: center; }
+.contact-list { display: grid; width: min(100%, 760px); grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.contact-list a { display: grid; gap: 6px; align-content: center; min-height: 100px; padding: 18px 14px; background: var(--paper); color: var(--forest); text-decoration: none; }
+.contact-list a:hover, .contact-list a:focus-visible { color: var(--rose); outline-color: var(--moss); }
+.contact-list span { color: var(--muted); font: 700 11px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
+.contact-list strong { font: 500 16px var(--serif); overflow-wrap: anywhere; }
 .registry { display: grid; justify-items: center; background: #f3efe3; text-align: center; }
 .registry h2 { margin-bottom: 12px; }
 .registry > p:last-child { max-width: 650px; margin: 0; color: var(--muted); font-size: 17px; }
@@ -388,7 +393,6 @@ h2 { font-size: clamp(46px, 6.5vw, 68px); }
 .faq-list summary { font-size: 20px; }
 .faq-list details p { font-size: 14px; }
 .rsvp-card strong { font-size: 28px; }
-.rsvp-card > span:nth-of-type(2) { font-size: 14px; }
 .rsvp-card-action { font-size: 12px; }
 .site-footer p { font-size: 12px; }
 
@@ -411,6 +415,7 @@ h2 { font-size: clamp(46px, 6.5vw, 68px); }
   .shared-album { grid-template-columns: 1fr; gap: 20px; }
   .album-qr { width: min(100%, 290px); justify-self: center; }
   .album-instruction { grid-column: 1; margin: -12px 0 0; }
+  .contact-list { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
   .stay-links { grid-template-columns: 1fr; }
