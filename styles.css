@@ -130,10 +130,11 @@ h2 em { color: var(--rose); font: normal 1.08em var(--script); }
 .rsvp-card strong { font: 500 26px var(--serif); }
 .rsvp-card-action { display: inline-flex; gap: 10px; margin-top: 5px; padding: 12px 18px; background: var(--sage); color: white; font: 700 10px var(--sans); letter-spacing: .1em; text-transform: uppercase; }
 .photos { background: var(--paper); text-align: center; }
-.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.photo-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
 .photo-grid figure { position: relative; aspect-ratio: 3 / 4; min-height: 0; margin: 0; overflow: hidden; background: #e7e9dd; text-align: left; }
 .photo-grid img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; transition: transform .4s ease; }
 .photo-grid figure:hover img { transform: scale(1.025); }
+.photo-number { position: absolute; z-index: 1; top: 9px; right: 9px; display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid rgba(255,255,255,.8); border-radius: 50%; background: rgba(38,56,45,.86); color: white; font: 700 12px var(--sans); }
 .photo-note { margin: 20px 0 0; color: var(--muted); font-size: 11px; font-style: italic; }
 .rsvp-form { display: grid; width: min(100%, 440px); gap: 9px; margin-top: 28px; text-align: left; }
 .rsvp-form label, .mini-form label { margin-top: 7px; color: #55594f; font-family: var(--sans); font-size: 11px; font-weight: 600; }
@@ -371,8 +372,11 @@ textarea { resize: vertical; }
   .explore-card { min-height: 250px; }
   .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+@media (max-width: 1100px) {
+  .photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 @media (max-width: 480px) {
-  .photo-grid { grid-template-columns: 1fr; }
+  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 body { font-size: 16px; }
@@ -418,6 +422,7 @@ h2 { font-size: clamp(46px, 6.5vw, 68px); }
 
 @media (max-width: 760px) {
   .site-nav a { font-size: 14px; }
+  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .timeline.schedule-list::before { left: 88px; }
   .schedule-list .timeline-item { grid-template-columns: 72px 1fr; gap: 32px; padding: 11px 0; }
   .schedule-list .timeline-item time { font-size: 12px; }
