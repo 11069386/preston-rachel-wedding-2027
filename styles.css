@@ -356,7 +356,7 @@ textarea { resize: vertical; }
 .dress-code { display: grid; justify-items: center; background: var(--paper); text-align: center; }
 .dress-code h2 { margin-bottom: 14px; }
 .dress-code-copy { max-width: 680px; margin: 0; color: var(--muted); font-size: 18px; line-height: 1.7; }
-.dress-code-reference { width: min(100%, 1000px); margin: 28px 0 0; overflow: hidden; border: 1px solid #d5dccd; background: #edf1e7; }
+.dress-code-reference { width: min(100%, 850px); margin: 28px 0 0; overflow: hidden; border: 1px solid #d5dccd; background: #edf1e7; }
 .dress-code-reference img { display: block; width: 100%; height: auto; }
 .dress-code-reference figcaption { padding: 12px 16px; color: var(--muted); font-size: 13px; font-style: italic; }
 
