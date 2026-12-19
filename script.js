@@ -26,16 +26,6 @@ function updateCountdown() {
 updateCountdown();
 window.setInterval(updateCountdown, 60_000);
 
-const photoGrid = document.querySelector(".photo-grid");
-if (photoGrid) {
-  const photos = Array.from(photoGrid.children);
-  for (let i = photos.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [photos[i], photos[j]] = [photos[j], photos[i]];
-  }
-  photoGrid.append(...photos);
-}
-
 menuToggle.addEventListener("click", () => {
   const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
   menuToggle.setAttribute("aria-expanded", String(!isOpen));
